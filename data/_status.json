@@ -178,5 +178,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "django/django": {
+  "fetched_now": 8,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
