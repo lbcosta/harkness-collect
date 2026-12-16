@@ -190,5 +190,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "nodejs/TSC": {
+  "fetched_now": 7,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
