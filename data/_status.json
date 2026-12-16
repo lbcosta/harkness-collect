@@ -40,5 +40,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "openai/codex": {
+  "fetched_now": 25,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
