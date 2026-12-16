@@ -130,5 +130,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "n8n-io/n8n": {
+  "fetched_now": 17,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
