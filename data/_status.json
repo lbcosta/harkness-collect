@@ -1,0 +1,14 @@
+{
+ "deepseek-ai/deepseek-harness (discussions)": {
+  "fetched_now": 79
+ },
+ "ghostty-org/ghostty (discussions)": {
+  "fetched_now": 60
+ },
+ "openclaw/openclaw": {
+  "fetched_now": 25,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
+ }
+}
