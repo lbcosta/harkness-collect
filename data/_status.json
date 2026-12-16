@@ -124,5 +124,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "vllm-project/vllm": {
+  "fetched_now": 15,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
