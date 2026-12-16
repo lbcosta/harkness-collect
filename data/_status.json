@@ -142,5 +142,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "astral-sh/uv": {
+  "fetched_now": 17,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
