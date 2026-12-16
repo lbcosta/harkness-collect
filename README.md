@@ -1,6 +1,6 @@
 # harkness-collect
 
-Coletor auxiliar da pesquisa `harkness`. Este repositório é público só para usar
+Coletor auxiliar da pesquisa [`lbcosta/harkness-research`](https://github.com/lbcosta/harkness-research) (antes `lbcosta/harkness`). Este repositório é público só para usar
 minutos gratuitos do GitHub Actions. Ele baixa comentários e reviews de issues e PRs
 **públicos** listados em `targets.tsv` e grava um JSONL por repositório em `data/`.
 
