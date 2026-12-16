@@ -1,0 +1,752 @@
+repo	number	type	comments	kind	title
+openclaw/openclaw	116277	issue	196	top	DeepSeek v4 Flash silent reply failure — no reply generated, generic fallback
+openclaw/openclaw	143524	issue	139	top	[Bug]: Agent SQLite WAL grows to 1.4–2.8 GB in days despite wal_autocheckpoint=1000; blocks gateway startup (Windows, 20
+openclaw/openclaw	49971	issue	128	top	RFC: Native Agent Identity & Trust Verification for OpenClaw
+openclaw/openclaw	3460	issue	120	top	Internationalization (i18n) & Localization Support
+openclaw/openclaw	75	issue	116	top	Linux/Windows Clawdbot Apps
+openclaw/openclaw	204775	issue	111	top	Design: prepared-release updates (state, ownership and plan)
+openclaw/openclaw	160959	issue	92	top	[Bug]: Gateway blocks for minutes while capturing large external plugins (2026.9.6 regression)
+openclaw/openclaw	121058	issue	97	top	Silent reply failures still recurring after #116277 closed — no queued reply payload
+openclaw/openclaw	26534	issue	78	top	Add DingTalk as a first-install channel option
+openclaw/openclaw	45471	issue	78	top	[Bug]: UI chat not opening
+openclaw/openclaw	8650	issue	69	top	[Feature]: Request: Switch Built-in Feishu Plugin to @m1heng/clawdbot-feishu/請求：將內置飛書插件切換為 @m1heng/clawdbot-feishu
+openclaw/openclaw	116201	issue	59	top	Realtime voice work can retain unbounded provider and consult state
+openclaw/openclaw	68936	pr	2500	top	Autofix: add PR review autofix pipeline + Windows daemon
+openclaw/openclaw	45132	pr	9	top	feat(slack): add mux receiver for multi-gateway deployments
+openclaw/openclaw	51673	pr	54	top	fix(core): preserve totalTokens on zero usage reports (Consolidated v2)
+openclaw/openclaw	80396	pr	705	top	fix(media): warn when MEDIA: token is skipped inside fenced code block (#41966)
+openclaw/openclaw	43961	pr	276	top	fix(gateway): SIGKILL stale process when graceful shutdown times out on restart/stop
+openclaw/openclaw	141004	pr	608	top	feat(audit): record observed runtime skill usage
+openclaw/openclaw	78595	pr	19	top	Refactor runtime state into SQLite
+openclaw/openclaw	102082	pr	575	top	fix(slack): suppress progress chrome sends
+openclaw/openclaw	89040	pr	460	top	perf: harden embedded bootstrap-context event loop and add substage timing
+openclaw/openclaw	65554	pr	3	top	Jdc4429 media support v2 - Updated to work with latest version 2026.4.11
+openclaw/openclaw	70864	pr	405	top	feat: add scoped mention pattern policy
+openclaw/openclaw	112589	pr	24	top	feat: add lease-bound metadata to session spawns
+openclaw/openclaw	29793	pr	154	top	feat(concurrency): optional workspace mutation locking for shared-workspace agents
+NousResearch/hermes-agent	24770	issue	302	top	[Feature Discussion] Native multi-provider memory routing - single-provider limitation
+NousResearch/hermes-agent	134889	issue	229	top	Tracking: one gateway owns every local session (#106742) — post-merge fixes
+NousResearch/hermes-agent	66616	issue	202	top	[skills-index-watchdog] Skills index is stale or degraded (degraded)
+NousResearch/hermes-agent	88584	issue	151	top	Automated Nous integration is blocked
+NousResearch/hermes-agent	143379	issue	142	top	RFC: THE DOC-CHAIN SUBSTRATE'S NETWORK — the read, the governance, the compaction
+NousResearch/hermes-agent	143547	issue	91	top	Unified gateway (#106742): open post-merge problems on main, continuing #134889
+NousResearch/hermes-agent	78647	issue	82	top	Repo-wide godfile eradication: residual 2K tasks after #102117
+NousResearch/hermes-agent	131859	issue	73	top	Cannot open a pull request via API: CreatePullRequest permission error (issue creation and fork PRs still work)
+NousResearch/hermes-agent	11179	issue	60	top	[Bug]: Responses stream crashes when terminal response.output is null
+NousResearch/hermes-agent	7237	issue	60	top	[Bug]: Error: Response truncated due to output length limit
+NousResearch/hermes-agent	127665	issue	60	top	[Bug]: Desktop renders one reply twice while its row is already committed (the overlay's fold exempts pending live rows)
+NousResearch/hermes-agent	127647	issue	48	top	Tracker: Desktop idle resource burn — renderer CPU/GPU, backend serve CPU, and memory (scope map for #122413 / #88288)
+NousResearch/hermes-agent	106742	pr	82	top	Unified gateway runtime: one gateway owns every local session (classic CLI, TUI, Desktop, API, ACP, bots, cron)
+NousResearch/hermes-agent	19	pr	135	top	Enhance async tool execution and error handling in Hermes agent for A…
+NousResearch/hermes-agent	75325	pr	593	top	feat(discord): add conservative voice barge-in
+NousResearch/hermes-agent	158289	pr	145	top	feat(cron): approve model-made jobs by capability tier; cron.proactive switch (salvage #158569)
+NousResearch/hermes-agent	93508	pr	56	top	feat(webapp): serve Desktop renderer in browsers
+NousResearch/hermes-agent	126167	pr	49	top	fix(gateway): preserve prompt pins and pending turn ownership
+NousResearch/hermes-agent	132346	pr	7	top	ci: real-update E2E gates every updater change; Windows crash cells for a killed update
+NousResearch/hermes-agent	165747	pr	12	top	feat(awareness): watch accounts, triage changes in batches, wake the agent within a daily budget
+NousResearch/hermes-agent	164777	pr	9	top	feat(desktop): Hermes Cloud machines on your Nous login appear automatically, in the Desktop app and the Webapp
+NousResearch/hermes-agent	68499	pr	174	top	fix(delegation): separate lifecycle from task outcome
+NousResearch/hermes-agent	98703	pr	62	top	feat: add safe pre-agent turn routing middleware
+NousResearch/hermes-agent	30179	pr	40	top	feat(egress): iron-proxy credential-injection firewall for sandboxes
+NousResearch/hermes-agent	132361	pr	10	top	fix(update): make the git/ZIP swap a single crash-safe commit point
+obra/superpowers	2530	issue	51	top	v7's brainstorm questions are rather annoying
+obra/superpowers	743	issue	27	top	Im seeing slowness in responses since using the skill
+obra/superpowers	895	issue	24	top	writing-plans: plans over-specify implementation, leaving no room for executor judgment
+obra/superpowers	1581	issue	24	top	Feature Request: Hermes Agent harness support — make Superpowers skills available in native Hermes format
+obra/superpowers	429	issue	24	top	Support for Claude Code Agent Teams (TeammateTool, SendMessage, TaskList)
+obra/superpowers	58	issue	23	top	Cannot use skills, not found
+obra/superpowers	189	issue	23	top	superpowers:brainstorm skill cannot be invoked - 'disable-model-invocation' error
+obra/superpowers	446	issue	23	top	How to know if Superpowers are being invoked?
+obra/superpowers	217	issue	21	top	Can superpowers support GitHub Copilot?
+obra/superpowers	76	issue	18	top	Not installing correct
+obra/superpowers	512	issue	17	top	brainstorming/writing-plans SKILL efficiency
+obra/superpowers	275	issue	16	top	[Bug] SessionStart:startup hook error
+obra/superpowers	70	pr	2	top	Add Playwright and iOS Simulator skills with ZIP distribution
+obra/superpowers	516	pr	10	top	feat: Adds native Qwen Code CLI support following the same patterns as Codex and OpenCode installers, incorporating find
+obra/superpowers	535	pr	6	top	feat: Adds native Antigravity support
+obra/superpowers	2214	pr	2	top	feat(skills): import proving-it-works-with-a-movie skill
+obra/superpowers	533	pr	9	top	feat: add GitHub Copilot CLI support
+obra/superpowers	66	pr	1	top	Claude/ashley tower overview 011 cut69 jy4 fh3 yvwhk md tr c
+obra/superpowers	470	pr	5	top	feat: Leverage Claude Code agent teams for parallel plan execution
+obra/superpowers	170	pr	3	top	Production-Tested Improvements: Mechanical Enforcement & Safety Gates
+obra/superpowers	537	pr	11	top	feat: Gemini CLI support for Superpowers
+obra/superpowers	320	pr	6	top	feat(gemini): add support for Gemini CLI integration
+obra/superpowers	192	pr	13	top	feat: Add Antigravity IDE integration
+obra/superpowers	1931	pr	3	top	feat: agentic-end-to-end-testing skill + spec-derived scenario cards
+obra/superpowers	69	pr	1	top	Add Playwright and iOS Simulator skills with ZIP distribution
+mattpocock/skills	483	issue	30	top	/code-review name clash with Claude Code built-in
+mattpocock/skills	508	issue	29	top	/implement has no completion step, finished tickets are never marked done
+mattpocock/skills	341	issue	18	top	grill-with-docs: resolved answers are not traceable through PRD, issues, and implementation
+mattpocock/skills	44	issue	17	top	Codex just asked me 200 questions
+mattpocock/skills	240	issue	16	top	GPT 5.5 often jumps straight to implementation after /grill-me
+mattpocock/skills	113	issue	15	top	Skills can only be used within the CLI, not the Desktop App
+mattpocock/skills	831	issue	14	top	Can we get the old grill-me back?
+mattpocock/skills	23	issue	13	top	The flow
+mattpocock/skills	130	issue	12	top	grill-with-docs: GLOSSARY.md (formerly CONTEXT.md) gets used as a plan and churns mid-round
+mattpocock/skills	21	issue	12	top	Add `marketplace.json` for plugin marketplace support
+mattpocock/skills	692	issue	12	top	new install instructions not working for claude
+mattpocock/skills	235	issue	12	top	handoff: a few ideas for persisting and tracking handoffs
+mattpocock/skills	876	pr	15	top	rename CONTEXT.md/CONTEXT-MAP.md convention to GLOSSARY.md/GLOSSARY-MAP.md
+mattpocock/skills	593	pr	10	top	Release v1.2
+mattpocock/skills	291	pr	4	top	Split skills into model-invoked vs user-invoked
+mattpocock/skills	1120	pr	2	top	v1.3: graduate implement-spec, pr and retro; remove resolving-merge-conflicts
+mattpocock/skills	650	pr	1	top	feat!: rename writing-great-skills → writing-for-agents and restructure
+mattpocock/skills	2	pr	4	top	Enhance SKILL.md with metadata and instructions
+mattpocock/skills	32	pr	6	top	Add Claude code official marketplace and plugins support
+mattpocock/skills	879	pr	6	top	Remove em-dashes from grilling skill
+mattpocock/skills	505	pr	4	top	Add setup-ts-deep-modules skill (in-progress)
+mattpocock/skills	807	pr	3	top	refactor: flatten skills/ and adopt Agent Plugins 1.0
+mattpocock/skills	81	pr	2	top	Separate content skills from backlog backend (#80)
+mattpocock/skills	565	pr	3	top	refactor(plugin): self-maintaining directory form for plugin skills
+mattpocock/skills	647	pr	3	top	feat(spawn): generalise claude-handoff into agent-agnostic spawn skill
+mattpocock/skills	1316	pr	1	security	software-factory: glossary skill for designing a factory
+mattpocock/skills	1504	pr	1	security	wizard: re-prompt on an undecodable .env value instead of wiping it
+affaan-m/ECC	1046	issue	54	top	[ECC 2.0] Agent orchestrator — lead agent coordinating 2-20 teammates
+affaan-m/ECC	3685	issue	31	top	[Feedback] reuse bounded batch preparation without weakening per-record checks
+affaan-m/ECC	2769	issue	30	top	Possible complementary direction: LongHorizon-Harness for sustained agent tasks
+affaan-m/ECC	909	issue	22	top	P2: Diff-aware upstream review automation for ECC Tools
+affaan-m/ECC	1045	issue	21	top	[ECC 2.0] Multi-session TUI manager with split-pane interface
+affaan-m/ECC	1047	issue	20	top	[ECC 2.0] Visual worktree manager with diff viewer
+affaan-m/ECC	565	issue	19	top	Demo: ECC-Tools Skill Creator Analysis
+affaan-m/ECC	3680	issue	17	top	[Feedback] search-first: add an existing-connector diagnostic reuse example
+affaan-m/ECC	15	issue	16	top	Plugin install failes with `plugins.0.source: Invalid input`
+affaan-m/ECC	3694	issue	15	top	[Feedback] preserve issue-only requests and explicitly excluded write scopes
+affaan-m/ECC	1048	issue	13	top	[ECC 2.0] Universal harness compatibility layer
+affaan-m/ECC	3682	issue	13	top	[Feedback] validate the complete task-specific field set before effectful actions
+affaan-m/ECC	3189	pr	205	top	feat(hooks): enforce high-confidence instincts at PreToolUse
+affaan-m/ECC	2764	pr	12	top	Claude/missionary calendar app ti6dr6
+affaan-m/ECC	730	pr	99	top	feat: add comprehensive C# language support
+affaan-m/ECC	3264	pr	46	top	feat(pi): curated pi/core skills+prompts profile with deterministic build, CI load test, and release sync
+affaan-m/ECC	3520	pr	152	top	fix: deliver ten focused guard, migration and evaluation repairs
+affaan-m/ECC	3511	pr	136	top	fix: integrate nine focused skill, instinct and documentation repairs
+affaan-m/ECC	2766	pr	122	top	feat(workflows): add complete documentation governance system
+affaan-m/ECC	1325	pr	37	top	feat: add quarkus to java part
+affaan-m/ECC	3217	pr	43	top	feat(gateguard): port evidence ledger, recognition audit, and scope passes
+affaan-m/ECC	2943	pr	142	top	feat(skills): add read-only docs governance audit
+affaan-m/ECC	3097	pr	111	top	feat(antigravity): add native security hooks
+affaan-m/ECC	2856	pr	104	top	feat: add Grok Build plugin and marketplace support
+affaan-m/ECC	4074	pr	8	top	feat: add experimental native Devin plugin manifest
+stablyai/orca	6364	issue	75	top	[Bug] Pasting images into an agent CLI not working using Remote Host
+stablyai/orca	6074	issue	58	top	[Feature]: Multiple windows
+stablyai/orca	6795	issue	55	top	[Bug] Orca suddenly VERY slow!
+stablyai/orca	2284	issue	40	top	[Feature]: Allow users to add custom agent presets, not only override commands for built-in agents
+stablyai/orca	6144	issue	36	top	[Bug] Laggy clause code terminal scroll
+stablyai/orca	4994	issue	35	top	Test discord message
+stablyai/orca	20512	issue	32	top	[Feature]: Automatic account failover on rate limit for managed Claude/Codex subscription accounts
+stablyai/orca	7013	issue	30	top	[Feature] Custom plugins?
+stablyai/orca	1099	issue	30	top	[Feature]: Multi-repo workspaces — view diffs of several repos at the same time
+stablyai/orca	15192	issue	28	top	[Bug]: Issues with duplicate Korean text and content disappearing in the terminal
+stablyai/orca	14130	issue	26	top	[Bug] Orca doesn't start up
+stablyai/orca	6357	issue	26	top	[Bug] Worktree in a monorepo, can not see files and git changes
+stablyai/orca	33131	pr	107	top	feat(claude): add opt-in rich terminal output
+stablyai/orca	9793	pr	205	top	feat(tasks): choose agent for GitHub issue workspace
+stablyai/orca	54888	pr	4	top	feat(office): offices that send work to several agents from one chat
+stablyai/orca	26298	pr	21	top	feat(perforce): Perforce projects get source control and a workspace copy per agent on every host
+stablyai/orca	62274	pr	30	top	feat(mistral-vibe): add native chats, managed accounts and usage
+stablyai/orca	40407	pr	85	top	feat(acp): add MiniMax Code (mcode) chat agent with model and effort selection
+stablyai/orca	45827	pr	67	top	feat(agents): duplicate an agent as a named copy with its own launch setup
+stablyai/orca	64454	pr	15	top	feat(stats): add Antigravity token history to Usage Analytics
+stablyai/orca	61314	pr	2	top	feat: stage, unstage, discard and commit from the plugin Git host API
+stablyai/orca	40334	pr	7	top	feat(sidebar): add project/group pinning and interleaved subgroup ordering
+stablyai/orca	42177	pr	42	top	Show and safely retry Codex account restarts
+stablyai/orca	38561	pr	45	top	feat(sidebar): compact headers, launch menus, and project AI defaults
+stablyai/orca	14838	pr	91	top	fix: correct agent commands, shell hooks, and runtime routing
+openai/codex	28756	issue	1124	top	unexpected status 404 Not Found: Unknown error, url: https://chatgpt.com/backend-api/codex/responses, cf-ray: ...
+openai/codex	14593	issue	630	top	Burning tokens very fast
+openai/codex	59060	issue	440	top	Told to reboot a server, it destroyed systemd, destroyed containers, ran random scripts, cost me $10,000+
+openai/codex	13568	issue	325	top	Usage dropping too quickly
+openai/codex	20161	issue	212	top	Phone number verification doesn't work
+openai/codex	28879	issue	211	top	Codex (gpt-5.5, Plus plan) — rate-limit cost per token jumped ~10-20x since June 16, draining the 5h budget in 2-3 promp
+openai/codex	11023	issue	207	top	Codex desktop app for Linux
+openai/codex	10410	issue	190	top	Codex Desktop App: macOS Intel (x86_64) support
+openai/codex	30364	issue	188	top	GPT-5.5 Codex reasoning-token clustering at 516/1034/1552 may be leading to degraded performance on complex tasks
+openai/codex	10450	issue	179	top	Remote Development in Codex Desktop App
+openai/codex	23794	issue	172	top	Codex Desktop no longer shows visible context/token usage indicator
+openai/codex	11189	issue	169	top	GPT-5.3-Codex being routed to GPT-5.2
+openai/codex	28307	pr	47	top	feat: queue TUI follow-ups through app-server
+openai/codex	18076	pr	2	top	Add goal core runtime (4 / 5)
+openai/codex	8442	pr	2	top	feat: introducing a network sandbox proxy
+openai/codex	27713	pr	35	top	[codex] Prototype workload identity federation for CLI auth
+openai/codex	28267	pr	29	top	feat: dispatch queued user messages through core idle extensions
+openai/codex	22668	pr	27	top	Wire managed MITM CA trust into child env
+openai/codex	28268	pr	39	top	feat: expose the User Message Queue app-server API
+openai/codex	6467	pr	9	top	feat: execpolicy v2
+openai/codex	13860	pr	45	top	Add Smart Approvals guardian review across core, app-server, and TUI
+openai/codex	25888	pr	23	top	Prepare managed child MITM CA env
+openai/codex	25731	pr	20	top	[codex-rs] support v2 personal access tokens
+openai/codex	24126	pr	24	top	feat(next-prompt): add suggestion engine [1 of 3]
+openai/codex	12334	pr	36	top	feat(tui): add /title terminal title configuration
+anomalyco/opencode	59387	issue	473	top	Free tier issues: read this first, then post your report here
+anomalyco/opencode	7410	issue	386	top	Broken Claude Max
+anomalyco/opencode	8030	issue	225	top	Copilot auth now sets far too many requests as "user" consuming premium requests rapidly
+anomalyco/opencode	631	issue	207	top	Windows Support
+anomalyco/opencode	4283	issue	161	top	Copy To Clipboard is not working
+anomalyco/opencode	18267	issue	154	top	Claude code 0auth broked!?
+anomalyco/opencode	20695	issue	150	top	Memory Megathread
+anomalyco/opencode	1505	issue	129	top	shift+enter keybinding not working
+anomalyco/opencode	1686	issue	126	top	Add OpenAI auth login like claude
+anomalyco/opencode	29079	issue	119	top	GPT Models takes too long to respond
+anomalyco/opencode	2242	issue	115	top	Is there a way to sandbox the agent ?
+anomalyco/opencode	28846	issue	95	top	[FEATURE]: Adjust Go usage limits after DeepSeek V4 Pro permanent 75% price reduction
+anomalyco/opencode	7032	pr	5	top	fix(core): add dispose functions to prevent subscription memory leaks
+anomalyco/opencode	7914	pr	2	top	fix(core): add dispose functions to prevent subscription memory leaks
+anomalyco/opencode	12633	pr	76	top	feat(tui): add auto-accept mode for permission requests
+anomalyco/opencode	4773	pr	63	top	Added: Ability to hide subagents from primary agents system prompt.
+anomalyco/opencode	40977	pr	66	top	fix(i18n): use 词元 instead of 令牌 for token in zh locale
+anomalyco/opencode	20491	pr	63	top	feat(opencode): add Kiro provider
+anomalyco/opencode	10597	pr	59	top	sqlite again
+anomalyco/opencode	18186	pr	48	top	anthropic legal requests
+anomalyco/opencode	20711	pr	1	top	feat(session): add sidekick — parallel chat companion for active sessions
+anomalyco/opencode	58297	pr	15	top	fix(core): Fix Github Bot so it is supported in v2
+anomalyco/opencode	8721	pr	48	top	fix: Prevent excessive Copilot premium request consumption
+anomalyco/opencode	8900	pr	47	top	feat(opencode): add copilot specific provider to properly handle copilot reasoning tokens
+anomalyco/opencode	13485	pr	44	top	fix(copilot): enable gpt-5.3-codex and other models requiring /responses endpoint
+SWE-agent/mini-swe-agent	469	issue	16	top	Tips for running qwen3 coder with mini-swe-agent?
+SWE-agent/mini-swe-agent	382	issue	15	top	OPENAI_API_KEY set but running swebench still reports litellm.AuthenticationError
+SWE-agent/mini-swe-agent	303	issue	11	top	Better support for local models
+SWE-agent/mini-swe-agent	161	issue	10	top	👋  Feedback on `mini` 
+SWE-agent/mini-swe-agent	710	issue	10	top	Read-only file system error while using singularity as environment
+SWE-agent/mini-swe-agent	737	issue	10	top	When FormatError in the traj.json No Assistant response information and step number is not correct.
+SWE-agent/mini-swe-agent	451	issue	9	top	[Done in v2.0] Logging for DefaultAgent?
+SWE-agent/mini-swe-agent	286	issue	9	top	[Feature Request] Support skipping mandatory interactive mini-extra config setup upon installation
+SWE-agent/mini-swe-agent	630	issue	9	top	How to debug Ollama hang?
+SWE-agent/mini-swe-agent	759	issue	9	top	mini-swe-agent + llama-server + litellm "openai_like" error
+SWE-agent/mini-swe-agent	756	issue	9	top	Understanding & Replicating mini-swe-agent scores on swebench.com
+SWE-agent/mini-swe-agent	401	issue	8	top	Lightweight sandboxing through wrapper commands
+SWE-agent/mini-swe-agent	792	pr	19	top	feat: add E2B cloud sandbox environment
+SWE-agent/mini-swe-agent	452	pr	22	top	Add bubblewrap environment
+SWE-agent/mini-swe-agent	567	pr	6	top	Enh: Allow extending cost limit in textual UI
+SWE-agent/mini-swe-agent	487	pr	11	top	[SWEBench] Add support for SWEBench evaluation
+SWE-agent/mini-swe-agent	319	pr	1	top	[WIP] Refactor textual confirmation prompt to allow more user input (human mode, restart etc.)
+SWE-agent/mini-swe-agent	425	pr	1	top	Fix: Get env template vars from environment itself
+SWE-agent/mini-swe-agent	628	pr	10	top	Added ContreeEnvironment
+SWE-agent/mini-swe-agent	679	pr	3	top	Integrate Modal for scalable remote execution
+SWE-agent/mini-swe-agent	585	pr	11	top	Save trajectory after each turn
+SWE-agent/mini-swe-agent	728	pr	9	top	Make trajectory serialization JSON-safe
+SWE-agent/mini-swe-agent	751	pr	5	top	Fixed a bug inside ContreeEnvironmentConfig.get_tag_by_image_url
+SWE-agent/mini-swe-agent	708	pr	3	top	Fix thinking block ordering in API messages
+SWE-agent/mini-swe-agent	476	pr	3	top	[apptainer / singularity] Retry building the sandbox if it fails
+earendil-works/pi	7547	issue	103	top	[Windows] [sink-thread] How do you use Pi on windows? What issues are you seeing?
+earendil-works/pi	4945	issue	88	top	openai-codex Connection Reliability Issues
+earendil-works/pi	5825	issue	42	top	Streaming markdown forces scroll to bottom
+earendil-works/pi	7730	issue	32	top	High CPU usage on Mac OS with long session
+earendil-works/pi	3357	issue	30	top	Official local LLM provider extension
+earendil-works/pi	2870	issue	29	top	Follow XDG Base Directory
+earendil-works/pi	10031	issue	28	top	Pi sporadically stuck in "Working..." when thinking is stopped with <esc>
+earendil-works/pi	6187	issue	28	top	Pi login hangs in WSL after browser-based GitHub Copilot device authorization
+earendil-works/pi	5653	issue	27	top	Move off Shrinkwrap
+earendil-works/pi	10256	issue	27	top	0.99.x: terminal color query replies leak into the prompt and BEL opens the external editor (mintty on Windows, ConPTY)
+earendil-works/pi	5514	issue	26	top	Project Trust Feature Feedback
+earendil-works/pi	8584	issue	26	top	TUI row corruption during streaming: assistant text rendered one word per line after long tool output
+earendil-works/pi	12614	pr	88	top	Google AI Ultra plan
+earendil-works/pi	120	pr	3	top	Sanitize image size before passing to AI APIs.
+earendil-works/pi	10528	pr	7	top	refactor nix part
+earendil-works/pi	7710	pr	1	top	feat(agent): restore suspended harness operations.
+earendil-works/pi	12005	pr	6	top	simplify llama.cpp setup guide
+earendil-works/pi	369	pr	8	top	tui: only check for emojis in visibleWidth when necessary
+earendil-works/pi	5385	pr	18	top	feat: detect first-run terminal theme
+earendil-works/pi	4005	pr	12	top	feat(ai): add Xiaomi MiMo provider
+earendil-works/pi	405	pr	11	top	feat: add configurable keybindings system
+earendil-works/pi	494	pr	9	top	feat: Add Amazon Bedrock provider
+earendil-works/pi	112	pr	9	top	A very lightweight implementation of a "bash mode"
+earendil-works/pi	10040	pr	16	top	feat(coding-agent): Codemode and MCP
+earendil-works/pi	8302	pr	15	top	feat(ai): amazon bedrock mantle
+earendil-works/pi	903	pr	5	security	Add support for intercepting bash
+earendil-works/pi	1694	pr	1	security	feat: D-Bus bridge, persona agents, skill extensions, and systemd units
+OpenHands/OpenHands	17546	issue	204	top	[Bug]: detect ports automatically instead of always using 3001
+OpenHands/OpenHands	12528	issue	61	top	[Bug]: openhands.app_server.errors.SandboxError: 500: Sandbox failed to start within 120s: oh-agent-server-5E1kNcydbSR13
+OpenHands/OpenHands	9745	issue	48	top	[Tracker] Integration tests
+OpenHands/OpenHands	9743	issue	37	top	[Tracker] Evaluation History
+OpenHands/OpenHands	9689	issue	31	top	[EPIC] Open the closed hands
+OpenHands/OpenHands	13268	issue	28	top	feat: SDK-created conversations should inherit SaaS settings (credentials, repo context)
+OpenHands/OpenHands	12083	issue	27	top	[Bug]: 500 error new conversation
+OpenHands/OpenHands	10649	issue	27	top	Proposal: Separate Repositories
+OpenHands/OpenHands	16997	issue	27	top	test
+OpenHands/OpenHands	9497	issue	24	top	[Bug]: The search API Key gets reset when you save settings
+OpenHands/OpenHands	13578	issue	23	top	[Bug]: Sandbox failed to start within 120s
+OpenHands/OpenHands	10555	issue	22	top	[Bug]: [UI] Settings page shows duplicate element IDs for React Aria controls (a11y/UX)
+OpenHands/OpenHands	13306	pr	94	top	settings: expose SDK settings schema to OpenHands
+OpenHands/OpenHands	13017	pr	52	top	Harmonize fastmcp 2.14.3 with enterprise (includes CVE-2025-66416 fix)
+OpenHands/OpenHands	9021	pr	65	top	Add Bitbucket microagent and backend implementation
+OpenHands/OpenHands	9349	pr	88	top	[agent] Add LLM risk analyzer
+OpenHands/OpenHands	17820	pr	22	top	perf(chat): virtualize the conversation message list
+OpenHands/OpenHands	9589	pr	18	top	[Refactor]: Add LLMRegistry for llm services
+OpenHands/OpenHands	13273	pr	9	top	feat(slack): implement repo selection with external_select for pagination
+OpenHands/OpenHands	16231	pr	38	top	feat(canvas): present structured error outcomes
+OpenHands/OpenHands	11265	pr	62	top	SAAS: Introducing orgs (phase 1)
+OpenHands/OpenHands	11183	pr	42	top	V1 Integration
+OpenHands/OpenHands	12773	pr	63	top	feat: Load workspace hooks for V1 conversations and add hooks viewer UI
+OpenHands/OpenHands	13793	pr	6	top	feat: add automation event forwarding for GitHub webhooks
+OpenHands/OpenHands	12786	pr	28	top	feat: add /clear endpoint for V1 conversations
+OpenHands/OpenHands	2140	issue	86	revert	[Bug]: SWE-bench reset_swe_env.py timeout
+OpenHands/OpenHands	1025	issue	50	revert	No agent started. Please wait a second.
+OpenHands/OpenHands	2469	issue	49	revert	Feature Request: VSCode Extension for Prompt Requests with selected code or files immediately in the context
+OpenHands/OpenHands	419	issue	65	security	Document LMStudio usage
+github/spec-kit	1414	issue	79	top	Unable to resolve chat model with family selection: gpt-4.1
+github/spec-kit	202	issue	27	top	Commands are not displayed
+github/spec-kit	4342	issue	27	top	[Extension]: Add AgentDocxV2 :AgentDocx evolved: same pipeline + far more autonomous Ticket Manager
+github/spec-kit	75	issue	26	top	SpecKit creates the illusion of work, generating a bunch of text
+github/spec-kit	9	issue	26	top	Support Cursor CLI
+github/spec-kit	167	issue	21	top	How do you upgrade spec-kit
+github/spec-kit	1476	issue	19	top	Native `git worktree` Support for Concurrent/Parallel Agent Execution
+github/spec-kit	581	issue	19	top	Mono repo considerations and best practices
+github/spec-kit	4065	issue	17	top	[Feature]: Stable, block-allocated identifiers (FR/SC/T/CHK) so edits never force a renumber
+github/spec-kit	865	issue	16	top	Spec Kit slash commands don't work in Copilot
+github/spec-kit	52	issue	16	top	Initialize specify within existing project
+github/spec-kit	1866	issue	16	top	[Bug]: specify commands do not work for Codex CLI
+github/spec-kit	2475	pr	11	top	feat(cli): implement specify self upgrade
+github/spec-kit	2877	pr	45	top	feat: system-aware tiered parallel pytest with cross-platform hardening
+github/spec-kit	2563	pr	15	top	generate integrations reference from catalog
+github/spec-kit	2704	pr	51	top	feat(workflows): add --dry-run flag to specify workflow run
+github/spec-kit	3419	pr	12	top	feat(workflows): align workflow CLI with extension command surface
+github/spec-kit	3459	pr	45	top	fix: register extensions for the active integration only
+github/spec-kit	2133	pr	0	top	feat(presets): Composition strategies (prepend, append, wrap) for templates, commands, and scripts
+github/spec-kit	5013	pr	64	top	fix(presets): recompose surviving skills when a lower preset layer is removed
+github/spec-kit	5117	pr	41	top	feat(codex): add --no-model-invocation integration option
+github/spec-kit	3386	pr	27	top	feat(scripts): port create-new-feature, setup-plan and setup-tasks to Python
+github/spec-kit	4305	pr	23	top	feat: add `specify artifact` introspection
+github/spec-kit	2442	pr	23	top	[Security hardening] Add automated security audit workflow
+github/spec-kit	4267	pr	25	top	feat: add `specify artifact` command exposing composition stacks as JSON
+github/spec-kit	2612	issue	15	security	[Feature]: Global installation mode — tooling at IDE level, project state at repo level
+github/spec-kit	2362	issue	14	security	[Feature]: Consider an optional secure development and architecture governance preset
+gastownhall/beads	5877	issue	134	top	Proposal: Memory Beads
+gastownhall/beads	7656	issue	69	top	[Memory] Implementation Status
+gastownhall/beads	5898	issue	66	top	Proposal: Beads History and Versioned Beads
+gastownhall/beads	8523	issue	63	top	CI is red on main
+gastownhall/beads	7914	issue	53	top	CI is red on main
+gastownhall/beads	4380	issue	29	top	Aux row re-key crashes the migration pass on dolt#11131-class drifted storage (server panic 'invalid hash length: 19') —
+gastownhall/beads	2573	issue	23	top	Moving to dolt pretty much made beads unusable for me
+gastownhall/beads	2938	issue	19	top	Beads feels painful to use
+gastownhall/beads	6051	issue	19	top	BDP: a draft protocol contract for versioning, memory, and federation
+gastownhall/beads	2559	issue	19	top	On system restart, or beads updates, connecting to dolt fails.
+gastownhall/beads	243	issue	18	top	Beads is getting slower
+gastownhall/beads	4259	issue	18	top	bd dolt pull unmergeable after multi-machine upgrade — migration 0043 forks the dependencies primary key (conditional DD
+gastownhall/beads	2188	pr	1	top	fix: guard CREATE DATABASE to prevent shadow databases on wrong server
+gastownhall/beads	2154	pr	2	top	fix: enable Dolt auto-start in NewFromConfigWithOptions
+gastownhall/beads	6358	pr	32	top	Phase 2: dual-write history behind flag - gastownhall/beads#6135 (supersedes #6354)
+gastownhall/beads	6037	pr	4	top	fix(bootstrap): probe git remotes for dolt data instead of rejecting; exit non-zero when bootstrap declines (#5743, #566
+gastownhall/beads	6010	pr	20	top	cmd/bd: label vocabulary enforcement (stacked on #6008)
+gastownhall/beads	7682	pr	15	top	fix(storage): dependency counts; docs for graph-plan edges (#7664, #7666)
+gastownhall/beads	3458	pr	27	top	perf(storage): SearchIssueSummaries narrow-projection foundation (be-nu4.3)
+gastownhall/beads	6038	pr	11	top	release: prep v1.3.0 — version bump, changelog rollup, release process docs, formula fixes
+gastownhall/beads	6008	pr	13	top	storage: opt-in label vocabulary registry
+gastownhall/beads	4753	pr	23	top	fix: enforce external capability blockers (#4769)
+gastownhall/beads	7312	pr	21	top	feat(close): add --cascade to close open descendants with the target
+gastownhall/beads	4844	pr	23	top	feat(dolt): add `bd dolt rebase` to reconcile colliding child IDs (#4796)
+gastownhall/beads	6154	pr	22	top	BDP bead-graph plan and W-arch design docs (P-1 rulings complete; docs-only)
+nodejs/node	37	issue	878	ai	logo ideas
+nodejs/node	52343	issue	109	ai	Redesign of the Node.js API Docs
+nodejs/node	33460	issue	104	ai	Special treatment for package.json resolution and exports?
+nodejs/node	1807	issue	95	ai	Release proposal: v3.0.0
+nodejs/node	5436	issue	81	ai	http.get returns "getaddrinfo ENOTFOUND" error
+nodejs/node	6307	issue	65	ai	order of getaddrinfo results not respected
+nodejs/node	62577	issue	52	ai	Requiring `Signed-off-by` moving forward
+nodejs/node	47207	issue	50	ai	ALPN callback function sometimes leads to segfault in node.js >= 18.13.0
+nodejs/node	64538	issue	38	ai	RISC-V: "Illegal instruction" crash when vector instructions detected by V8
+nodejs/node	55735	issue	35	ai	Pointer Compression and Isolate Groups
+nodejs/node	49182	issue	35	ai	Relax package.json#imports prefix
+nodejs/node	27363	issue	32	ai	Regression issue with keep alive connections
+nodejs/node	41056	issue	32	ai	npm ERR! code ERR_SSL_CIPHER_OPERATION_FAILED
+nodejs/node	2578	issue	32	ai	npm install and other http requests fail with getaddrinfo ENOENT in a Windows Docker container
+nodejs/node	2468	issue	31	ai	Investigate flaky test test-dns
+nodejs/node	61478	pr	114	ai	Virtual File System for Node.js
+nodejs/node	57343	pr	216	ai	build, doc: use new api doc tooling
+nodejs/node	61767	pr	61	ai	module: add clearCache for CJS and ESM
+nodejs/node	61871	pr	20	ai	buffer: improve performance of multiple Buffer operations
+nodejs/node	62105	pr	27	ai	doc: create ai-guidelines and include to CONTRIBUTING
+nodejs/node	65993	pr	21	ai	quic: add Http3Session, so you can explicitly pick the app protocol
+nodejs/node	63653	pr	49	ai	vfs: integrate with CJS and ESM module loaders
+nodejs/node	61503	pr	56	ai	net: add setTypeOfService and getTypeOfService to Socket
+nodejs/node	63651	pr	33	ai	diagnostics_channel: add opt-in subscriber suppression via bypassBy and bypassed()
+nodejs/node	62447	pr	19	ai	doc: add policy on LLM-generated contributions
+nodejs/node	64369	pr	62	ai	inspector,http: support builtin http request bodies
+nodejs/node	62045	pr	61	ai	build, doc: move to redesign
+nodejs/node	64894	pr	36	ai	worker: add support for Web Workers
+nodejs/node	13478	pr	30	ai	inspector: perform DNS lookup for host
+nodejs/node	49869	pr	16	ai	esm: `--experimental-default-type` flag to flip module defaults
+nodejs/node	11	issue	323	policy	Feature Request: Every async function returns Promise
+nodejs/node	3402	issue	204	policy	Don't resolve symlinks when requiring
+nodejs/node	36396	issue	92	policy	module: ESM loaders next steps
+nodejs/node	47130	issue	77	policy	ECONNRESET while doing http 1.1 keep alive requests and server closes the connections
+nodejs/node	30323	issue	67	policy	PPC32 port guidance
+nodejs/node	5020	pr	466	policy	Adding Core support for Promises
+nodejs/node	53725	pr	144	policy	module: add --experimental-strip-types
+nodejs/node	22079	pr	94	policy	Linux large pages - after rebase
+nodejs/node	9304	pr	89	policy	Trace event support for Node.js
+llvm/llvm-project	185382	issue	100	ai	[CIR] Upstream handling of AArch64 (Arm) Neon builtins
+llvm/llvm-project	227821	issue	76	ai	[mlir][vector] Remove in_bounds from Xfer Ops
+llvm/llvm-project	39893	issue	53	ai	Clang fails to pass validation when compiled with gcc-9 in release build.
+llvm/llvm-project	177259	issue	38	ai	[libc][math][c++23] Implement BFloat16 higher math functions
+llvm/llvm-project	198106	issue	34	ai	OCUDU benchmarks notably slower on clang22 than gcc16 on avx512 target
+llvm/llvm-project	61220	issue	34	ai	Met "clang-16: error: clang frontend command failed with exit code 134 (use -v to see invocation)"
+llvm/llvm-project	172266	issue	33	ai	16% compile-time slowdown after clang #161671
+llvm/llvm-project	19312	issue	33	ai	Experiment with a -Windent warning
+llvm/llvm-project	105512	issue	32	ai	clang -cc1 -analyze crashes with Assertion `(!BB || Parent == NodeTrait::getParent(const_cast<NodeT *>(BB))) && "cannot 
+llvm/llvm-project	72413	issue	32	ai	[compiler-rt] lots of "warning: unknown warning option '-Werror=builtin-declaration-mismatch'" messages
+llvm/llvm-project	44218	issue	31	ai	Wrong optimization: instability of x87 floating-point results leads to nonsense
+llvm/llvm-project	39374	issue	31	ai	[X86] cmov conversion hurts binary search performance
+llvm/llvm-project	181481	issue	31	ai	[M68k] Backend cannot handle 32-bit offsets for memory loads and jumps
+llvm/llvm-project	189117	issue	30	ai	[LoopFusion] Cost model development
+llvm/llvm-project	213520	issue	30	ai	clang++-22 segfaults in AsmPrinter::preprocessXXStructorList when compiling OpenMP code (-fopenmp=libomp)
+llvm/llvm-project	65200	pr	41	ai	[libc++][ranges] Implement P1899 `ranges::stride_view`.
+llvm/llvm-project	113510	pr	35	ai	[RFC] Initial implementation of P2719
+llvm/llvm-project	120920	pr	34	ai	[libc++][ranges] P2542R8: Implement `views::concat`
+llvm/llvm-project	221328	pr	26	ai	[OpenCL][Clang] Add initial support for cooperative matrix extension
+llvm/llvm-project	187252	pr	8	ai	[LAA] Add stencil group merging to reduce runtime pointer checks
+llvm/llvm-project	199606	pr	58	ai	[SLP] Add store-to-load forwarding conflict cost for widened store chains
+llvm/llvm-project	177665	pr	45	ai	[PGO][AMDGPU] Add basic HIP offload PGO support
+llvm/llvm-project	141312	pr	32	ai	[libc++] Implement P1885R12: `<text_encoding>`
+llvm/llvm-project	88712	pr	22	ai	[MLIR][SCF] Add an API to fuse consumer to a producer within scf loop
+llvm/llvm-project	216164	pr	21	ai	[flang] Add -finit-local= to initialize automatic variables
+llvm/llvm-project	203405	pr	15	ai	[LoopIdiomRecognize] Enable clmul optimization for CRC loops
+llvm/llvm-project	182595	pr	15	ai	[VPlan] Implement VPlan-based unit-strideness speculation
+llvm/llvm-project	195823	pr	21	ai	[LoopVectorize] Improve Vectorization of Low Trip Count Loops
+llvm/llvm-project	206888	pr	12	ai	[X86] AVX10_V2_AUX Implementation
+llvm/llvm-project	187986	pr	31	ai	[Clang][AIX] Add -mloadtime-comment-vars flag to preserve identifying variables
+llvm/llvm-project	33896	issue	119	policy	InstCombine cannot blindly assume that inttoptr(ptrtoint x) -> x
+llvm/llvm-project	60622	issue	66	policy	Over-aggressively optimization on infinite loops
+llvm/llvm-project	7559	issue	66	policy	Add zero-cost exceptions for ARM (EHABI)
+llvm/llvm-project	22963	issue	64	policy	24% performance degradation in SciMark2's Sparse matmult benchmark
+llvm/llvm-project	56301	issue	56	policy	[bug] clang miscompiles coroutine awaiter, moving write across a critical section
+llvm/llvm-project	92418	pr	27	policy	[LoopVectorizer] Add support for partial reductions
+llvm/llvm-project	95842	pr	8	policy	[VPlan] Implement interleaving as VPlan-to-VPlan transform.
+ghostty-org/ghostty	1972	issue	72	ai	Clickable file paths
+ghostty-org/ghostty	1442	issue	43	ai	minimal RTL support for single lines
+ghostty-org/ghostty	4504	issue	36	ai	macOS: Font rendering inconsistencies depending on monitor DPI
+ghostty-org/ghostty	1847	issue	31	ai	Include scrollback history in state restoration
+ghostty-org/ghostty	10432	issue	31	ai	Segfault in claude before its first answer in Fontconfig.discover
+ghostty-org/ghostty	10749	issue	30	ai	macOS: Not possible to cmd+c/cmd+x from rename tab, search, other text fields
+ghostty-org/ghostty	13070	issue	30	ai	Check whether the `tabs` style works correctly after the first public release of Golden Gate
+ghostty-org/ghostty	9932	issue	24	ai	Accessibility: AXVisibleCharacterRange returns wrong data; AXRangeForPosition, AXBoundsForRange missed
+ghostty-org/ghostty	1935	issue	22	ai	Feature: Support for tmux's Control Mode
+ghostty-org/ghostty	10258	issue	19	ai	Page.layout capacity overflow causes massive page allocations
+ghostty-org/ghostty	9191	issue	18	ai	macOS: deadlock when selecting text in 1.2.x (no reproduction yet)
+ghostty-org/ghostty	1844	issue	17	ai	Feature request: keybind to swap to last active tab
+ghostty-org/ghostty	11462	issue	16	ai	Clicking a prompt line with no input shouldn’t move the cursor to the start of the input
+ghostty-org/ghostty	2227	issue	14	ai	Add action to create left split with custom size
+ghostty-org/ghostty	2582	issue	13	ai	Click to move cursor doesn't work properly when command is too long
+ghostty-org/ghostty	7608	pr	33	ai	Add SSH Integration Configuration Option
+ghostty-org/ghostty	13837	pr	2	ai	i18n: Irish translation for Ghostty 1.4
+ghostty-org/ghostty	13779	pr	35	ai	gtk: implement GtkAccessibleText for the terminal surface
+ghostty-org/ghostty	13842	pr	10	ai	Add Serbian translation
+ghostty-org/ghostty	13819	pr	0	ai	i18n: update pt_BR translations
+ghostty-org/ghostty	9857	pr	58	ai	feat(macos): add tab support for QuickTerminal - continued
+ghostty-org/ghostty	13745	pr	26	ai	macos,gtk: add broadcast support to sync across panes
+ghostty-org/ghostty	13777	pr	10	ai	i18n: update Lithuanian translation for v1.4
+ghostty-org/ghostty	6773	pr	34	ai	Add zh_TW Traditional Chinese locale
+ghostty-org/ghostty	11079	pr	42	ai	font/shaper: add RTL shaping for Arabic and Hebrew
+ghostty-org/ghostty	12604	pr	11	ai	Implement needed modifications for issue #12600, more flexible copy-on-select and middle-click-action
+ghostty-org/ghostty	10328	pr	10	ai	gtk: add GSettings generic module and respect gtk-enable-primary-paste on gtk systems
+ghostty-org/ghostty	14269	pr	29	ai	 gtk: support fractional surface scaling
+ghostty-org/ghostty	14795	pr	10	ai	i18n: Add Hindi translation
+ghostty-org/ghostty	10818	pr	30	ai	replace CIELAB with OKLCH for 256-color palette interpolation
+ghostty-org/ghostty	10282	issue	12	policy	Crash in certain combinations of newlines and colored output
+ghostty-org/ghostty	5255	issue	9	policy	Kitty Graphics: Support Animation Frames
+ghostty-org/ghostty	9145	issue	2	policy	Request: Focus originating Ghostty window when a notification is clicked (active notification behavior)
+ghostty-org/ghostty	6004	pr	16	policy	gtk: add localization support, take 3
+ghostty-org/ghostty	10976	pr	5	policy	i18n: rename `.po` files
+tldraw/tldraw	5122	issue	19	ai	Open source tldraw Computer
+tldraw/tldraw	1780	issue	17	ai	Add table shape type
+tldraw/tldraw	7078	issue	16	ai	UserDataSyncer reboot loop after database reset in dev
+tldraw/tldraw	5708	issue	15	ai	Exported images include unexpected visual artifacts
+tldraw/tldraw	8082	issue	15	ai	Move tests to closed source repo
+tldraw/tldraw	5466	issue	12	ai	Docs: useReactor is undocumented
+tldraw/tldraw	7755	issue	12	ai	TypeScript OOM when using TLGlobalShapePropsMap with complex discriminated union prop types
+tldraw/tldraw	5883	issue	12	ai	tldraw Computer API fetch error
+tldraw/tldraw	6152	issue	10	ai	Stack overflow when dragging sheets into each other
+tldraw/tldraw	5612	issue	10	ai	Text tool crashes after 3.10.1 upgrade
+tldraw/tldraw	6695	issue	8	ai	crossorigin attribute not set on images
+tldraw/tldraw	4353	issue	8	ai	Paste Mermaid diagram and auto-draw
+tldraw/tldraw	5110	issue	8	ai	Sticky notes look different when exported as SVG
+tldraw/tldraw	5153	issue	8	ai	Make tldraw CSP compliant
+tldraw/tldraw	7695	issue	7	ai	Contributions policy
+tldraw/tldraw	6982	pr	3	ai	feat(dotcom): add multi-fairy system and agent API
+tldraw/tldraw	8216	pr	5	ai	feat(editor): add first-class theme system with display values for shape customization
+tldraw/tldraw	8194	pr	6	ai	feat(mermaid): add @tldraw/mermaid package for diagram-to-shape conversion
+tldraw/tldraw	6516	pr	8	ai	feat: add agent template
+tldraw/tldraw	6739	pr	9	ai	improvement: use augmentation-based shape types
+tldraw/tldraw	5572	pr	2	ai	feat(arrow): add elbow arrows
+tldraw/tldraw	6862	pr	27	ai	docs: change all titles to sentence case
+tldraw/tldraw	9503	pr	11	ai	feat(dotcom): production Browser Run thumbnails and shared board screenshot MCP
+tldraw/tldraw	11844	pr	10	ai	feat(editor): add registerPermissionHandler and can
+tldraw/tldraw	8469	pr	8	ai	feat(editor): introduce canvas OverlayUtil system
+tldraw/tldraw	6678	pr	6	ai	feat: add agent starter template
+tldraw/tldraw	9782	pr	7	ai	feat: commenting followups
+tldraw/tldraw	6470	pr	25	ai	perf: detect target maximum FPS
+tldraw/tldraw	6964	pr	6	ai	refactor(analytics): migrate to vanilla JS and modular architecture
+tldraw/tldraw	6908	pr	13	ai	feat(examples): add bezier curve shape example
+tldraw/tldraw	6313	issue	6	policy	Asset imports don't work with Vite 6
+tldraw/tldraw	8107	issue	5	policy	Create tldraw Claude Code plugin with skills and docs reference
+tldraw/tldraw	7556	issue	5	policy	Optimize draw shape storage by omitting pressure data for mouse input
+tldraw/tldraw	7548	issue	4	policy	Decide whether to backport tldraw.com main menu design to SDK
+tldraw/tldraw	7422	issue	4	policy	Arrowheads sometimes disappear
+tldraw/tldraw	8036	pr	13	policy	feat(i18n): migrate the SDK to ICU MessageFormat and react-intl
+tldraw/tldraw	6722	pr	29	policy	docs: automate documentation and add jsdoc comments
+curl/curl	21779	issue	36	ai	Kernel decoupling of FDs under extreme load
+curl/curl	14154	issue	33	ai	OpenSSL SSL_connect: SSL_ERROR_SYSCALL in connection
+curl/curl	22466	issue	29	ai	curl fails to negotiate Kerberos with Extended Protection for Authentication (EPA) enabled on the target URL
+curl/curl	23237	issue	23	ai	OpenSSL 3/4 and quiche H3 valgrind issues on arm64
+curl/curl	2132	issue	23	ai	Crash with libCurl 7.57.0 and CURL_LOCK_DATA_CONNECT
+curl/curl	19661	issue	22	ai	Completed download runs into slow-speed timeout due to imposed bandwidh limitations
+curl/curl	17965	issue	22	ai	Complete failure to access a specific subdomain when using certain SSL backends
+curl/curl	9513	issue	18	ai	no access to HTTP CONNECT proxy error response body content
+curl/curl	21997	issue	17	ai	curl websocket doesn't work with Chrome Devtools Protocol
+curl/curl	1332	issue	17	ai	Cannot get connection information when using TCP Fast Open
+curl/curl	12604	issue	16	ai	flag `--cacert` behavior isn't consistent between macOS and Linux
+curl/curl	23846	issue	15	ai	[vuln] curl_easy_reset ignored in notify callback: credential leak and UAF
+curl/curl	17834	issue	15	ai	HTTP/3 Support with OpenSSL 3.5.1 Issue
+curl/curl	20326	issue	14	ai	curl_multi_perform() calls sigaction() on empty multi handle, causing high CPU consumption with many threads
+curl/curl	17363	issue	14	ai	Impossible to use `curl` to resolve `.onion` addresses using Tor Project's `oniux` tool
+curl/curl	21355	pr	36	ai	tool: add a retry delay for all transfers to the same host on http error 429
+curl/curl	21239	pr	4	ai	httpsig: add RFC 9421 HTTP Message Signatures support
+curl/curl	6109	pr	41	ai	support CAfile in memory
+curl/curl	6718	pr	7	ai	Provide callback to pass client cert distinguished names to application
+curl/curl	20521	pr	11	ai	docs: document idle connection behavior for socket callbacks
+curl/curl	21315	pr	27	ai	spnego: block NTLM fallback in SPNEGO negotiation
+curl/curl	22383	pr	20	ai	tool_doswin: don't use `TerminateThread` in stdin relay
+curl/curl	12482	pr	15	ai	asyn-thread: use GetAddrInfoExW on >= Windows 8
+curl/curl	21598	pr	7	ai	src: add `curlx_memzero()` to clear buffers securely
+curl/curl	22386	pr	0	ai	HTTP Message Signatures + tweaks
+curl/curl	21153	pr	15	ai	HTTP/3 proxy CONNECT and MASQUE CONNECT-UDP support (ngtcp2 QUIC) 
+curl/curl	20003	pr	13	ai	ws: option to allow a refused websocket upgrade
+curl/curl	12136	pr	43	ai	asyn-thread: don't use PF_INET6 for getaddrinfo on Windows
+curl/curl	7034	pr	25	ai	cmake: fix support for UnixSockets feature on Win32
+curl/curl	22406	pr	8	ai	tidy-up: use more `static`, `sizeof()`, `char[]`, double-const
+curl/curl	2076	issue	37	policy	On AIX - the generated src/Makefile and lib/Makefile require gnu make
+curl/curl	13035	issue	21	policy	curl using cmake on arm32 systems build error -Werror=cast-align
+curl/curl	7229	issue	19	policy	./configure fails with Unicode build
+curl/curl	17857	issue	16	policy	Unable to build curl with quiche 0.24.4
+curl/curl	4346	pr	48	policy	Option to use windows ca store with openssl.
+curl/curl	13250	pr	43	policy	Dockerfile for release automation
+curl/curl	1228	pr	30	policy	CMake: Support for DarwinSSL and mbedTLS + cleanup
+curl/curl	12897	pr	25	policy	SHA-512/256 real implementation
+anthropics/claude-code	16157	issue	1507	top	[BUG] Instantly hitting usage limits with Max subscription
+anthropics/claude-code	38335	issue	888	top	[BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)
+anthropics/claude-code	34229	issue	757	top	[BUG] Phone verification
+anthropics/claude-code	42796	issue	583	top	[MODEL] Claude Code is unusable for complex engineering tasks with the Feb updates
+anthropics/claude-code	17118	issue	410	top	[Feature Request] Support for OpenCode and Max plan
+anthropics/claude-code	6235	issue	410	top	Feature Request: Support AGENTS.md.
+anthropics/claude-code	60705	issue	360	top	Model behavior: /goal Stop-hook directive cited as authorization for unrequested actions; absence-from-search treated as
+anthropics/claude-code	27302	issue	346	top	[FEATURE] Support multiple Connector accounts (same connector, different accounts) in Claude and Claude Code on the web 
+anthropics/claude-code	3648	issue	337	top	Terminal Scrolling Uncontrollably During Claude Code Interaction
+anthropics/claude-code	91870	issue	292	top	Mods - make Claude 10x more extensible
+anthropics/claude-code	18435	issue	291	top	[FEATURE] Add the ability to manage multiple Claude accounts within the Claude Desktop app with easy switching between p
+anthropics/claude-code	3572	issue	274	top	Anthropic API Overloaded Error with Repeated 529 Status Codes
+anthropics/claude-code	41447	pr	238	top	feat: open source claude code ✨
+anthropics/claude-code	41611	pr	88	top	add the missing source to claude code
+anthropics/claude-code	39043	pr	33	top	Remove "retro-futuristic" recommendation from Frontend Design Skill
+anthropics/claude-code	41518	pr	18	top	Fully Open Source Claude Code
+anthropics/claude-code	46450	pr	0	top	Optimized
+anthropics/claude-code	41589	pr	18	top	docs: Claude Code 源码架构分析（中文）+ 源码文件
+anthropics/claude-code	41568	pr	15	top	Rust Implementation: High-Performance Rewrite of Claude Code
+anthropics/claude-code	16683	pr	12	top	fix: Remove date suffix from version header to fix semver parsing
+anthropics/claude-code	33390	pr	1	top	feat(plugins): hook-integrity-guard security plugin
+anthropics/claude-code	38045	pr	0	top	feat: Add lean-agents plugin for subagent context bloat workaround
+anthropics/claude-code	37241	pr	0	top	Add agents-md plugin: auto-load AGENTS.md at session start (#6235)
+anthropics/claude-code	40572	pr	0	top	feat: Add support for global Hookify rules
+anthropics/claude-code	115627	pr	1	top	Add a workflow that hides malware comments
+anthropics/claude-code	39148	pr	8	regression	feat: add preserve-session plugin for path-independent session history
+anthropics/claude-code	35683	pr	7	regression	Add scroll-fix plugin: fixes terminal scroll-to-top regression (all platforms)
+anthropics/claude-code	87079	pr	6	regression	fix(security-guidance): make ** glob patterns match zero-depth paths
+anthropics/claude-code	89404	pr	2	regression	validate-agent.sh: don't abort at the first warning (set -e + ((x++))) and stop false-flagging valid agents
+anthropics/skills	492	issue	46	top	Security: Community skills distributed under anthropic/ namespace enable trust boundary abuse
+anthropics/skills	228	issue	17	top	Enable org-wide skill sharing in Claude.ai
+anthropics/skills	556	issue	13	top	run_eval.py: claude -p never triggers skills/commands (0% trigger rate across all queries)
+anthropics/skills	62	issue	10	top	All my skills have disappeared an now i get errors
+anthropics/skills	1329	issue	10	top	Proposing a second skill: compact-memory (symbolic notation for compact agent state)
+anthropics/skills	202	issue	8	top	skill-creator should be updated to best practice
+anthropics/skills	1385	issue	8	top	[Proposal] Reasoning Quality Gate Pipeline: Pre-task Calibration → Adversarial Review → Delivery Verification
+anthropics/skills	405	pr	2	top	Update
+anthropics/skills	1066	pr	0	top	Add markdown-to-image skill: Markdown → PNG image cards
+anthropics/skills	119	pr	0	top	Add Deal Machine MCP Server - Ultimate Real Estate Investment Expert
+anthropics/skills	688	pr	1	top	Add tufte-swiss-typography skill
+anthropics/skills	1046	pr	6	top	feat: add new skill definition files for frontend-design, ai-experien…
+anthropics/skills	1742	pr	11	top	fix(mcp-builder): support mcp>=2 streamable_http_client import and custom headers
+anthropics/skills	203	pr	2	top	Add Docling document processing skill
+anthropics/skills	238	pr	0	top	refactor(skills): rewrite skill-creator to best practices
+vllm-project/vllm	14452	issue	139	ai	[Doc]: Steps to run vLLM on your RTX5080 or 5090!
+vllm-project/vllm	50576	issue	130	ai	[Feature]: SM8x (Ampere A100/A800) support for DeepSeek-V4-Flash / DeepSeek-V4-Flash-0731 DSpark
+vllm-project/vllm	1441	issue	115	ai	Does vllm support the Mac/Metal/MPS? 
+vllm-project/vllm	27433	issue	111	ai	[Feature]: Batch Invariant Feature and Performance Optimization
+vllm-project/vllm	299	issue	104	ai	Support Multiple Models
+vllm-project/vllm	22403	issue	102	ai	[Bug]: For GPT OSS 120B: Expected 2 output messages (reasoning and final), but got 7.
+vllm-project/vllm	41834	pr	446	ai	[New Model][Nvidia] Add SM12x support for DeepSeek V4 Flash with essential fixes
+vllm-project/vllm	20059	pr	79	ai	[Core] Allow full cudagraph with separate attention routines and orthogonal to compilation, add support for FA2 and Flas
+vllm-project/vllm	5649	pr	171	ai	[Feature] OpenAI-Compatible Tools API + Streaming for Hermes & Mistral models
+vllm-project/vllm	12388	pr	46	ai	[V1][Core] Support for Structured Outputs
+vllm-project/vllm	20859	pr	89	ai	[Feature] limit thinking tokens (hard limit)
+vllm-project/vllm	26847	pr	14	ai	[Frontend][torch.compile] CompilationConfig Overhaul (#20283): Set up -O infrastructure
+vllm-project/vllm	54521	issue	56	policy	[Bug]: Qwen3.8-Flash-Next: greedy decoding is non-deterministic from persistent_topk in prefill when prompt length nears
+vllm-project/vllm	421	issue	46	policy	+34% higher throughput?
+vllm-project/vllm	37729	issue	38	policy	[Bug]: V1 engine core deadlocks under concurrent load (fp8 + prefix caching + Qwen3.5)
+n8n-io/n8n	19359	issue	108	ai	Out of Memory when using "Extract from File" node with "Extract From PDF"
+n8n-io/n8n	17522	issue	82	ai	Cannot read properties of null (reading 'length')
+n8n-io/n8n	14653	issue	80	ai	Connection lost after upgrade to 1.88.0
+n8n-io/n8n	21716	issue	77	ai	MCP tool calls are failing due to new toolCallId, previous n8n worfklows won't run on update to most recent version!
+n8n-io/n8n	14539	issue	64	ai	MCP server and client connection problem
+n8n-io/n8n	22523	issue	61	ai	User auth for M365 no longer possible
+n8n-io/n8n	46368	pr	5	ai	feat(editor): Replace the main sidebar with a navigation rail and panel
+n8n-io/n8n	39886	pr	11	ai	feat(editor): Preview agent output and review agent checks in the Evals tab (no-changelog)
+n8n-io/n8n	44673	pr	7	ai	feat(editor): Integrate Agent guardrails and human review
+n8n-io/n8n	20199	pr	5	ai	fix: Remove all Array.push argument spread in nodes code, enable lint rule
+n8n-io/n8n	41020	pr	7	ai	feat(core): Add background self-healing investigations (no-changelog)
+n8n-io/n8n	18626	pr	51	ai	feat(NocoDB Node): Add new data apis and use new api version
+n8n-io/n8n	25656	issue	17	policy	Upgrading to v2.7.x Causes All Workflow Editing to FAIL as OFFLINE When n8n Runs on Google Cloud Run
+n8n-io/n8n	14497	issue	9	policy	Bug Report: OAuth2 PKCE flow ignores client_secret in final token exchange
+n8n-io/n8n	19945	issue	9	policy	Salesforce OAuth not working properly
+n8n-io/n8n	43623	pr	6	policy	feat(core): Add read-only guard for Linear and Notion MCP calls in agent preview (no-changelog)
+n8n-io/n8n	42516	pr	11	policy	feat(editor): Add a shared version history list
+duckdb/duckdb	14734	issue	28	ai	DuckDB does not properly read TIMETZ types
+duckdb/duckdb	13848	issue	28	ai	DuckDB 1.1 on windows cannot load extension ?
+duckdb/duckdb	21669	issue	24	ai	INTERNAL Error: Information loss on integer cast in CachingFileHandle when reading multi-file Parquet from S3
+duckdb/duckdb	1403	issue	23	ai	Feature Request , Add support for Google Cloud Storage
+duckdb/duckdb	3193	issue	20	ai	Invalid Input Error on CSV
+duckdb/duckdb	22716	issue	17	ai	FPE crash when progress bar enabled
+duckdb/duckdb	26955	pr	13	ai	Support DECIMAL widths beyond 38 digits, stored as BIGNUM blobs
+duckdb/duckdb	26762	pr	21	ai	Logging Part 1b: Enable Multiple LogSinks
+duckdb/duckdb	27616	pr	27	ai	Support CREATE FUNCTION ... LANGUAGE: extension-defined function languages as macro entry members
+duckdb/duckdb	27567	pr	24	ai	NUMERIC: a generic exact numeric type with run-time representations
+duckdb/duckdb	18518	pr	31	ai	Push Hive filtering into Glob()
+duckdb/duckdb	29719	pr	9	ai	Fix correlated aggregate ownership for JSON arrows
+duckdb/duckdb	7013	issue	21	policy	DuckDB JDBC doesnt seem to work with timestamps in Tableau
+duckdb/duckdb	6153	issue	13	policy	Handle 503 Slowdown responses from S3 glob requests
+duckdb/duckdb	3589	pr	11	policy	Issue #1187: Virtual Generated Columns
+astral-sh/uv	5903	issue	258	ai	Using `uv run` as a task runner
+astral-sh/uv	1495	issue	156	ai	Add an option to store virtual environments in a centralized location outside projects
+astral-sh/uv	1384	issue	104	ai	Support .env-files
+astral-sh/uv	6794	issue	89	ai	Upgrade dependencies in `pyproject.toml` (`uv upgrade`)
+astral-sh/uv	1491	issue	78	ai	uv pip install inconsistent failure on Windows
+astral-sh/uv	6935	issue	66	ai	Workspaces and monorepo support (add sync --all-packages)
+astral-sh/uv	20790	pr	8	ai	Support proxy indexes through reversible artifact URLs
+astral-sh/uv	17854	pr	3	ai	Add support for locking build dependencies
+astral-sh/uv	19122	pr	5	ai	Add module owners to workspace metadata
+astral-sh/uv	19884	pr	4	ai	Use locked ty versions in uv check
+astral-sh/uv	10939	pr	13	ai	Add `UV_PYTHON_DOWNLOADS_JSON_URL` to set custom managed python sources
+astral-sh/uv	21467	pr	3	ai	Allow manually specifying build dependency hashes in configuration
+astral-sh/uv	6349	issue	80	policy	Request for `uv.lock` to support different index urls across different developer machines and CI environments
+astral-sh/uv	18890	issue	44	policy	uv version 0.11.x appears to be broken for macos
+astral-sh/uv	2252	issue	31	policy	Packages that fail to install under PEP 517 with build isolation
+astral-sh/uv	23560	pr	0	policy	Release 0.14.0
+astral-sh/uv	18637	pr	10	policy	Cache compiled bytecode (.pyc) across installs per package/version/python
+yt-dlp/yt-dlp	6539	issue	173	ai	CeskaTelevize broken
+yt-dlp/yt-dlp	16529	issue	134	ai	[SBS] Unable to download SMIL file: HTTP Error 410: Gone
+yt-dlp/yt-dlp	17456	issue	120	ai	[Youtube] ERROR: unable to download video data: HTTP Error 403: Forbidden (with `android_vr`)
+yt-dlp/yt-dlp	14404	issue	112	ai	[Announcement] Upcoming new requirements for YouTube downloads
+yt-dlp/yt-dlp	13831	issue	109	ai	[YouTube] Unable to download video subtitles: HTTP Error 429: Too Many Requests
+yt-dlp/yt-dlp	9506	issue	97	ai	[TikTok] Failed to parse JSON/ No video formats found
+yt-dlp/yt-dlp	13515	pr	126	ai	[fd/sabr] Add YouTube SABR protocol downloader
+yt-dlp/yt-dlp	7595	pr	20	ai	[rh:curlcffi] Add support for `curl_cffi` (curl-impersonate)
+yt-dlp/yt-dlp	10693	pr	91	ai	[ie/rplaylive] Add extractor for rplay.live
+yt-dlp/yt-dlp	12840	pr	1	ai	[ie/youtube] Add a PO Token Provider Framework
+yt-dlp/yt-dlp	8508	pr	6	ai	[RadioComercial] Add extractor
+yt-dlp/yt-dlp	8274	pr	0	ai	[Allstar] Add extractor
+yt-dlp/yt-dlp	1551	pr	42	policy	[Twitch] Live chat
+yt-dlp/yt-dlp	3412	pr	17	policy	[GoPlay] Adds extractor as a replacement of old Vier extractors
+supabase/supabase	15930	issue	83	ai	Supabase auth (google) not working properly
+supabase/supabase	6435	issue	75	ai	Allow newlines in SMS OTP template
+supabase/supabase	17941	issue	74	ai	Local Studio - Feature Request for Saving Snippets Locally
+supabase/supabase	16857	issue	71	ai	Trouble with File Upload in Self-Hosted Supabase Using Docker
+supabase/supabase	43142	issue	63	ai	Supabase down on JIO ISP
+supabase/supabase	12429	issue	63	ai	Allow custom domains for API & Storage
+supabase/supabase	54220	pr	4	ai	wip
+supabase/supabase	53449	pr	5	ai	docs(cli): show config examples in TOML and JSONC
+supabase/supabase	47097	pr	13	ai	docs: standardise next steps on overview pages with content listings
+supabase/supabase	52127	pr	6	ai	fix(studio): push history when opening url-driven panels
+supabase/supabase	30068	pr	3	ai	Feat/compute and disk
+supabase/supabase	41444	pr	13	ai	feat(docs): edge functions JWT Signing Keys guide
+supabase/supabase	34386	issue	22	policy	API Gateway delays/timeouts (19-40s) across all operations - Similar to March 22 incident
+supabase/supabase	3444	issue	14	policy	'contains()' & 'in()' filter not working inside 'or()' filter
+react/react	17355	issue	154	ai	"Should not already be working" in Firefox after a breakpoint/alert
+react/react	24430	issue	93	ai	Bug: Hydration mismatch error due to plugins generating script tag on top
+react/react	17256	issue	45	ai	"NotFoundError: Failed to execute 'removeChild' on 'Node'" when using React.Fragment <></> with Chrome extension which d
+react/react	9999	issue	42	ai	False positive getDefaultProps warning when mixing development and production versions
+react/react	24283	issue	38	ai	Suppress "Download the React DevTools" log for a better development experience
+react/react	32030	issue	33	ai	Bug: React 19 cannot run apps in both dev & production mode simultaneously
+react/react	35474	pr	14	ai	Fix: Attach custom element event listeners during hydration
+react/react	36173	pr	23	ai	[compiler] Port React Compiler to Rust
+react/react	22114	pr	24	ai	Remove the warning for setState on unmounted components
+react/react	12886	pr	18	ai	Added production profiling bundle type
+react/react	36353	pr	5	ai	docs: Add comprehensive React contribution and development guide
+react/react	33305	pr	2	ai	[mcp] Add MCP tool to print out the component tree of the currently open React App
+react/react	13991	issue	515	policy	Hooks + multiple instances of React
+react/react	1657	issue	107	policy	Missing SVG tags and attributes
+react/react	2642	issue	49	policy	Make setState return a promise
+react/react	6618	pr	65	policy	Validate server markup against the DOM rather than string checksum
+react/react	26446	pr	51	policy	Generate sourcemaps for production build artifacts
+react/react	15037	pr	42	policy	Update Rollup version to 1.19.4 and fix breaking changes
+oven-sh/bun	159	issue	183	ai	Bun's Roadmap
+oven-sh/bun	1825	issue	119	ai	`bun test`
+oven-sh/bun	12117	issue	103	ai	Possible memory leak when used with MongoDB
+oven-sh/bun	2246	issue	94	ai	Bun implementing a Formatter and Linter
+oven-sh/bun	4290	issue	90	ai	Support V8 C++ APIs for "nan" addons and other packages to work
+oven-sh/bun	7823	issue	59	ai	Restore mock.module using mock.restore not work as expect
+oven-sh/bun	30412	pr	710	ai	Rewrite Bun in Rust
+oven-sh/bun	39965	pr	10	ai	Native OpenTelemetry tracing (Bun.otel)
+oven-sh/bun	46528	pr	271	ai	http, net, tls: consolidate the open fetch, Bun.serve, node:http, node:http2, HTTP/3, node:net and node:tls pull request
+oven-sh/bun	31155	pr	5	ai	net,tls: port Node.js net/tls compatibility tests and fix the gaps they surface — half-open/reset/write semantics, serve
+oven-sh/bun	46383	pr	23	ai	`bun check`: TypeScript 7.1 and incremental checks
+oven-sh/bun	28932	pr	32	ai	Sign SHASUMS256.txt in the same buildkite run that uploads canary archives
+oven-sh/bun	643	issue	89	policy	Support reading from .npmrc
+oven-sh/bun	30719	issue	48	policy	PathString::slice dangling reference UB - add Miri to CI
+oven-sh/bun	5866	issue	34	policy	Support `watch: true` in `Bun.build()`
+microsoft/vscode	519	issue	607	ai	Allow to change the font size and font of the workbench
+microsoft/vscode	249326	issue	509	ai	Support Harmony Next PC
+microsoft/vscode	253124	issue	472	ai	Meta: Request rate limiting
+microsoft/vscode	3130	issue	455	ai	Allow customization of mouse shortcuts
+microsoft/vscode	40239	issue	439	ai	Feature Request: Enable/disable extensions from config file
+microsoft/vscode	28795	issue	432	ai	Editor: scroll jumps randomly (related to Chrome, Electron, xinput)
+microsoft/vscode	280236	pr	3	ai	Enabling sandboxing for terminal commands execution through copilot chat. 
+microsoft/vscode	288294	pr	46	ai	Support metered connections for updates, extensions, Git, telemetry, settings sync, and ExP with API and user settings
+microsoft/vscode	317381	pr	0	ai	Issue reporter wizard
+microsoft/vscode	332410	pr	19	ai	agentHost: centralize session and chat catalog metadata
+microsoft/vscode	314520	pr	2	ai	fix: guard unlockFromCodingAgent against uninitialized input part (fixes #314442)
+microsoft/vscode	332487	pr	5	ai	Launch skill: attach the repo's automation library to a running instance
+microsoft/vscode	253136	issue	414	policy	Meta: Sorry, your request failed. Please try again.
+microsoft/vscode	253137	issue	292	policy	Meta: Language Model Unavailable
+django/django	21636	pr	15	ai	Fixed #37115, Refs #5929 -- Added a CompositeField expression to support multi-column subqueries.
+django/django	21052	pr	41	ai	Fixed #35514 -- Implemented dictionary-based EMAIL_PROVIDERS.
+django/django	17515	pr	30	ai	Added #34277 --  Add Conditional WHERE Clause to bulk_create for SQLite and PostgreSQL
+django/django	16905	pr	42	ai	Fixed #24686 -- Allowed moving a model between apps.
+django/django	9983	pr	59	ai	Refs #29444 -- Allowed returning multiple fields from INSERT statements on PostgreSQL.
+django/django	21496	pr	3	ai	Refs #5929 -- Added a CompositeField expression to support multi-column subqueries.
+django/django	15687	pr	73	policy	Fixed #33308 -- Added support for psycopg version 3
+django/django	14463	pr	48	policy	Fixed #18468 -- Added support for comments on columns and tables.
+kubernetes/kubernetes	60807	issue	180	ai	deleting namespace stuck at "Terminating" state
+kubernetes/kubernetes	117819	issue	124	ai	Network readiness for indexed job + headless service depends on presence of pod
+kubernetes/kubernetes	52757	issue	120	ai	Is sharing GPU to multiple containers feasible?
+kubernetes/kubernetes	57291	issue	109	ai	Make CrashLoopBackoff timing tuneable, or add mechanism to exempt some exits
+kubernetes/kubernetes	20227	issue	105	ai	kubectl port-forward container listener to local port
+kubernetes/kubernetes	138149	issue	99	ai	Migrate DRA components to support granular authorization on status updates
+kubernetes/kubernetes	140629	pr	95	ai	[FG: InPlacePodVerticalScalingExclusiveCPUs] Fix Static CPU management policy alongside InPlacePodVerticalScaling
+kubernetes/kubernetes	129719	pr	154	ai	[CLOSED ALL PARTS MOVED TO 140629] [FG:InPlacePodVerticalScalingExclusiveCPUs] Fix Static CPU management policy alongsid
+kubernetes/kubernetes	140084	pr	90	ai	KEP-5941 for DRA shared consumable capacity
+kubernetes/kubernetes	140186	pr	14	ai	KEP 5823: Pod-level Checkpoint
+kubernetes/kubernetes	27113	pr	473	ai	Automated cherry pick of #26418
+kubernetes/kubernetes	123412	pr	41	ai	Job: Support for the SuccessPolicy
+kubernetes/kubernetes	23864	issue	200	policy	Support port ranges or whole IPs in services
+kubernetes/kubernetes	3760	issue	187	policy	use iptables for proxying instead of userspace
+kubernetes/kubernetes	68026	issue	121	policy	Fix golint failures
+kubernetes/kubernetes	125488	pr	25	policy	DRA for 1.31
+kubernetes/kubernetes	128010	pr	26	policy	Pod Certificates: Preliminary implementation of KEP-4317
+nodejs/TSC	1702	issue	33	extra	The state of nomination process and the meaning of being a core collaborator.
+nodejs/TSC	1747	issue	30	extra	Self-serve model for funding Node.js work
+nodejs/TSC	1840	issue	24	extra	Node.js Technical Steering Committee (TSC) Meeting 2026-03-25
+nodejs/TSC	1723	issue	21	extra	NodeJS Feature Bounty Program
+nodejs/TSC	1826	issue	14	extra	Proposal: Moving security reports to a public workflow
+nodejs/TSC	1848	pr	0	extra	Add minutes for 2026-04-01 meeting
+nodejs/TSC	1895	pr	0	extra	build(deps-dev): bump brace-expansion from 2.0.2 to 2.1.4
+astral-sh/.github	1	pr	0	extra	Add an AI policy
+astral-sh/.github	3	pr	0	extra	Add the security policy
+astral-sh/.github	2	pr	0	extra	Add the Code of Conduct
+astral-sh/.github	5	pr	0	extra	Clarify the AI policy more
+astral-sh/.github	4	pr	0	extra	Clarify AI policy
+python/devguide	1950	issue	24	extra	Add guideline about crediting tools as authors
+python/devguide	1777	issue	4	extra	Suggested elaboration of AI policies
+python/devguide	1513	issue	4	extra	Bug: Generative AI guidance seems too permissive
+python/devguide	1804	pr	7	extra	Initial draft of Python 'Security Policy'
+python/devguide	1576	pr	8	extra	Update `translation/translators.rst`
+python/devguide	1778	pr	18	extra	Update guidelines on using GenAI
+llvm/llvm-www	184	pr	0	extra	Fix HTTPS links, outdated Features text, and basic mobile layout
+deepseek-ai/deepseek-harness	0	discussions	0	discussions	repo:deepseek-ai/deepseek-harness
+deepseek-ai/deepseek-harness	1	discussions	0	discussions	repo:deepseek-ai/deepseek-harness security OR plugin OR breaking OR remove
+ghostty-org/ghostty	0	discussions	0	discussions	repo:ghostty-org/ghostty AI OR LLM OR policy OR vouch

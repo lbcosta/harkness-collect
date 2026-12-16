@@ -1,0 +1,29 @@
+name: collect
+
+# Baixa comentários e reviews das issues/PRs listadas em targets.tsv.
+# Roda quando targets.tsv ou o coletor mudam, ou manualmente.
+on:
+  push:
+    paths:
+      - targets.tsv
+      - collect.py
+      - .github/workflows/collect.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect
+        run: python3 collect.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
