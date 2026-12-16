@@ -46,5 +46,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "anomalyco/opencode": {
+  "fetched_now": 25,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
