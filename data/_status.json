@@ -160,5 +160,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "react/react": {
+  "fetched_now": 18,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
