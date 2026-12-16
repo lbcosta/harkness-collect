@@ -154,5 +154,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "supabase/supabase": {
+  "fetched_now": 14,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
