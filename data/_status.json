@@ -94,5 +94,11 @@
   "errors": 0,
   "already": 0,
   "mode": "graphql"
+ },
+ "ghostty-org/ghostty": {
+  "fetched_now": 35,
+  "errors": 0,
+  "already": 0,
+  "mode": "graphql"
  }
 }
